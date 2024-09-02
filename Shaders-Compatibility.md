@@ -1,0 +1,1 @@
+You can find on this page shaders and if features of Sky Aesthetics are supported with this shader
