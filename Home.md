@@ -1,0 +1,142 @@
+# Custom Planets Sky
+
+Now that you have your beautiful planets registered, your planet need to have a beautiful sky !
+
+## Creation of the Resourcepack
+
+First, you'll need to create the base of the resourcepack. The structure of the resourcepack should look like this :
+
+```
+├─ assets
+│  └─ [namespace]
+│         └─ sky
+│
+└─ pack.mcmeta
+```
+
+
+**The sky folder**
+This folder will contains all of the custom skies for our planets.
+
+```json
+{
+  "id": "minecraft:overworld",
+  "cloud": true,
+  "cloud_height": 192,
+  "fog": true,
+  "rain": true,
+  "custom_vanilla_objects": {
+    "sun": true,
+    "sun_texture": "textures/environment/sun.png",
+    "sun_height": 450,
+    "sun_size": 200,
+    "moon": false,
+    "moon_phase": true,
+    "moon_texture": "textures/environment/moon_phases.png",
+    "moon_height": 75,
+    "moon_size": 75
+  },
+  "sunrise_color": 16755035,
+  "stars": {
+    "vanilla": false,
+    "moving_stars": true,
+    "count": 10000,
+    "all_days_visible": false,
+    "scale": 0.05,
+    "color": {
+      "r": 255,
+      "g": 255,
+      "b": 255
+    }
+  },
+  "sky_type": "NORMAL",
+  "sky_color": {
+    "custom_color": false,
+    "color": [255, 255, 255]
+  },
+  "sky_objects": []
+}
+```
+
+`id`: The id of the dimension
+
+`cloud`: if the dimension should have cloud
+
+`cloud_height`: The height of the clouds
+
+`fog`: if the dimension should have fog
+
+`rain`: Should the rain/snow is render
+
+
+**custom_vanilla_objects**
+
+`sun`: If there is a sun in the dimension
+
+`sun_texture`: The texture of the sun
+
+`sun_height`: The height on the sky of the sun
+
+`sun_size`: The size of the sun
+
+`moon`: If there is a moon in the dimension
+
+`moon_phase`: If there are moon phases
+
+`moon_texture`: The texture of the moon
+
+`moon_height`: The height of the moon
+
+`moon_size`: The size of the moon
+
+
+
+`sunrise_color`: The color of the sunrise (decimal color)
+
+
+**Stars**
+`vanilla`: should the stars need to be vanilla stars (If true, all the other params dont' count)
+
+`moving_stars`: should the stars move 
+
+`count`: The amount of stars
+
+`all_days_visible`: If the stars should be rendered even when it's the day
+
+`sky_type`: A don't know but this should stay "NONE"
+
+`sky_objects`: A list of Sky Objects
+
+**Sky Objects**
+Sky Objects allows you to add object to the sky.
+
+```json
+    {
+      "texture": "stellaris:textures/environment/solar_system/earth.png",
+      "blend": true,
+      "size": 8.0,
+      "rotation": [
+        60.0,
+        0.0,
+        5.0
+      ],
+      "height": 100,
+      "rotation_type": "DAY"
+    }
+```
+
+`texture`: The texture of the object
+
+`blend`: If the object should blend
+
+`size`: The size of the object
+
+`rotation`: A Vector3 that is the rotation of the object
+
+`height`: The height of the object in the sky
+
+`rotation_type`: if the object should move with like the sun. Possibilities : DAY, NIGHT and STATIC
+
+## Examples
+
+You can find exemples in the github of the [Stellaris Project](https://github.com/st0x0ef/stellaris/tree/1.21/common/src/main/resources/assets/stellaris/renderer/sky)
