@@ -103,7 +103,12 @@ This folder will contains all of the custom skies for our planets.
 
 `all_days_visible`: If the stars should be rendered even when it's the day
 
-`sky_type`: A don't know but this should stay "NONE"
+`scale`: the size of the stars
+
+`color`: The R, G and B value of the stars color
+
+
+`sky_type`: Available type "END", "NONE" and "NORMAL"
 
 `sky_objects`: A list of Sky Objects
 
