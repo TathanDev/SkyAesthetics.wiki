@@ -149,5 +149,7 @@ You can find exemples in the github of the [Stellaris Project](https://github.co
 ## New Features and breaking changes
 
 This mod is, like I said, still in development so new feature will "normally" be available.
+
 But this mean that the json files can be broke because of that. It's why all the new features will be set to `Optional` to avoid broken resource packs !
+
 ⚠️ : The features will be set optional only during the version! This means that a feature introduce in `1.1.0` will become Unoptional in `1.2.0`
