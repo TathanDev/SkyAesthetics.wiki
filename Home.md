@@ -24,37 +24,52 @@ This folder will contains all of the custom skies for our planets.
   "cloud": true,
   "cloud_height": 192,
   "fog": true,
-  "rain": true,
   "custom_vanilla_objects": {
     "sun": true,
     "sun_texture": "textures/environment/sun.png",
     "sun_height": 450,
     "sun_size": 200,
-    "moon": false,
+    "moon": true,
     "moon_phase": true,
     "moon_texture": "textures/environment/moon_phases.png",
     "moon_height": 75,
     "moon_size": 75
   },
+  "weather": [
+    {
+      "rain": true,
+      "acid_rain": false
+    }
+  ],
   "sunrise_color": 16755035,
   "stars": {
     "vanilla": false,
-    "moving_stars": true,
-    "count": 10000,
+    "moving_stars": false,
+    "count": 100,
     "all_days_visible": false,
     "scale": 0.05,
     "color": {
       "r": 255,
       "g": 255,
       "b": 255
+    },
+    "shooting_stars": {
+      "percentage": 99,
+      "random_lifetime": [20, 100],
+      "scale": 0.5,
+      "speed": 0.4,
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      }
     }
   },
-  "sky_type": "NORMAL",
-  "sky_color": {
-    "custom_color": false,
-    "color": [255, 255, 255]
-  },
-  "sky_objects": []
+  "sky_type": "END",
+  "sky_objects": [],
+  "constellations": [
+    "sky_aesthetics:big_dipper"
+  ]
 }
 ```
 
@@ -69,7 +84,7 @@ This folder will contains all of the custom skies for our planets.
 `rain`: Should the rain/snow is render
 
 
-**custom_vanilla_objects**
+### custom_vanilla_objects**
 
 `sun`: If there is a sun in the dimension
 
@@ -89,12 +104,13 @@ This folder will contains all of the custom skies for our planets.
 
 `moon_size`: The size of the moon
 
-
+***
 
 `sunrise_color`: The color of the sunrise (decimal color)
 
+***
 
-**Stars**
+### Stars
 `vanilla`: should the stars need to be vanilla stars (If true, all the other params dont' count)
 
 `moving_stars`: should the stars move 
@@ -107,10 +123,28 @@ This folder will contains all of the custom skies for our planets.
 
 `color`: The R, G and B value of the stars color
 
+***
+
+** Shooting Stars**
+(Available in 1.1.0 (1.21)
+
+`percentage`: Every tick, a random number will be gererated (Min 1 and Max 100) and if the value is equals or bigger than the percentage, a new shooting star will be created
+
+`random_lifetime`: The minimum and maxium value for the random lifetime of a shooting star
+
+`scale`: the scale/size of the star
+
+`speed`: the speed of the star
+
+`color`: the R, G and B value of the star color
+
+***
 
 `sky_type`: Available type "END", "NONE" and "NORMAL"
 
 `sky_objects`: A list of Sky Objects
+
+***
 
 **Sky Objects**
 Sky Objects allows you to add object to the sky.
@@ -141,6 +175,11 @@ Sky Objects allows you to add object to the sky.
 `height`: The height of the object in the sky
 
 `rotation_type`: if the object should move with like the sun. Possibilities : DAY, NIGHT and STATIC
+
+***
+
+**Constellations**
+`constellations`: a custom list of constellation
 
 ## Examples
 
