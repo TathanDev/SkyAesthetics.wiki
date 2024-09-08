@@ -1,6 +1,6 @@
 # Custom Planets Sky
 
-Now that you have your beautiful planets registered, your planet need to have a beautiful sky !
+Learn how to have a beautiful sky !
 
 ## Creation of the Resourcepack
 
