@@ -125,7 +125,8 @@ This folder will contains all of the custom skies for our planets.
 
 ***
 
-** Shooting Stars**
+** Shooting Stars **
+
 (Available in 1.1.0 (1.21)
 
 `percentage`: Every tick, a random number will be gererated (Min 1 and Max 100) and if the value is equals or bigger than the percentage, a new shooting star will be created
