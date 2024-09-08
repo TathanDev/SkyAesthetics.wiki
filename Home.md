@@ -84,7 +84,7 @@ This folder will contains all of the custom skies for our planets.
 `rain`: Should the rain/snow is render
 
 
-### custom_vanilla_objects**
+### Custom Vanilla Objects
 
 `sun`: If there is a sun in the dimension
 
@@ -146,7 +146,7 @@ This folder will contains all of the custom skies for our planets.
 
 ***
 
-**Sky Objects**
+### Sky Objects
 Sky Objects allows you to add object to the sky.
 
 ```json
