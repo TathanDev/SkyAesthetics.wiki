@@ -24,6 +24,7 @@ This folder will contains all of the custom skies for our planets.
   "cloud": true,
   "cloud_height": 192,
   "fog": true,
+  "rain": true,
   "custom_vanilla_objects": {
     "sun": true,
     "sun_texture": "textures/environment/sun.png",
@@ -35,12 +36,6 @@ This folder will contains all of the custom skies for our planets.
     "moon_height": 75,
     "moon_size": 75
   },
-  "weather": [
-    {
-      "rain": true,
-      "acid_rain": false
-    }
-  ],
   "sunrise_color": 16755035,
   "stars": {
     "vanilla": false,
@@ -67,6 +62,10 @@ This folder will contains all of the custom skies for our planets.
   },
   "sky_type": "END",
   "sky_objects": [],
+  "sky_color": {
+    "custom_color": false,
+    "color": [255, 255, 255]
+  },
   "constellations": [
     "sky_aesthetics:big_dipper"
   ]
@@ -176,6 +175,13 @@ Sky Objects allows you to add object to the sky.
 `height`: The height of the object in the sky
 
 `rotation_type`: if the object should move with like the sun. Possibilities : DAY, NIGHT and STATIC
+
+***
+
+### Sky Color
+
+`custom_color` : enable the custom color
+`color`: the R, G and B value for the sky color
 
 ***
 
