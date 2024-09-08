@@ -125,7 +125,7 @@ This folder will contains all of the custom skies for our planets.
 
 ***
 
-** Shooting Stars **
+**Shooting Stars**
 
 (Available in 1.1.0 (1.21)
 
