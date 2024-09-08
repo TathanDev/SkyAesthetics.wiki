@@ -181,11 +181,13 @@ Sky Objects allows you to add object to the sky.
 ### Sky Color
 
 `custom_color` : enable the custom color
+
 `color`: the R, G and B value for the sky color
 
 ***
 
 **Constellations**
+
 `constellations`: a custom list of constellation
 
 ## Examples
