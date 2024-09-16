@@ -128,7 +128,7 @@ This folder will contains all of the custom skies for our planets.
 
 (Available in 1.1.0 (1.21)
 
-`percentage`: Every tick, a random number will be gererated (Min 1 and Max 100) and if the value is equals or bigger than the percentage, a new shooting star will be created
+`percentage`: Every tick, a random number will be gererated (Min 1 and Max 1000) and if the value is equals or bigger than the percentage, a new shooting star will be created
 
 `random_lifetime`: The minimum and maxium value for the random lifetime of a shooting star
 
