@@ -20,7 +20,8 @@ This folder will contains all of the custom skies for our planets.
 
 ```json
 {
-  "id": "minecraft:overworld",
+  "id": "namespace:my_sky",
+  "world": "minecraft:overworld",
   "cloud": true,
   "cloud_height": 192,
   "fog": true,
@@ -68,11 +69,17 @@ This folder will contains all of the custom skies for our planets.
   },
   "constellations": [
     "sky_aesthetics:big_dipper"
-  ]
+  ],
+  "condition": {
+    "condition": true,
+    "biome": "minecraft:plains"
+  }
 }
 ```
 
-`id`: The id of the dimension
+`id`: The id of your sky
+
+`world`: The world/dimension you want your sky to be active
 
 `cloud`: if the dimension should have cloud
 
