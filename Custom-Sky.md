@@ -191,13 +191,13 @@ Sky Objects allows you to add object to the sky.
 
 ***
 
-**Constellations**
+**Constellations** (Optionnal)
 
 `constellations`: a custom list of constellation
 
 ***
 
-### Show Condition
+### Show Condition (Optionnal)
 With this, you can configure your custom sky to only render if the player is in a biome(s)
 
 `condition` : if the condition is active
