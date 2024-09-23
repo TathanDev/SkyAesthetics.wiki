@@ -190,6 +190,18 @@ Sky Objects allows you to add object to the sky.
 
 `constellations`: a custom list of constellation
 
+### Show Condition
+With this, you can configure your custom sky to only render if the player is in a biome(s)
+
+`condition` : if the condition is active
+
+`biome` : which biome you want the sky to be active
+
+`biomes` : a tag biome.  You can only choose between `biome` and `biomes`
+
+⚠️ : Don't make two skies active in the same biomes !
+
+
 ## Examples
 
 You can find exemples in the github of the [Stellaris Project](https://github.com/st0x0ef/stellaris/tree/1.21/common/src/main/resources/assets/stellaris/renderer/sky)
