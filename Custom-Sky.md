@@ -122,8 +122,6 @@ This folder will contains all of the custom skies for our planets.
 
 `color`: The R, G and B value of the stars color
 
-***
-
 **Shooting Stars**
 
 (Available in 1.1.0 (1.21)
@@ -189,6 +187,8 @@ Sky Objects allows you to add object to the sky.
 **Constellations**
 
 `constellations`: a custom list of constellation
+
+***
 
 ### Show Condition
 With this, you can configure your custom sky to only render if the player is in a biome(s)
