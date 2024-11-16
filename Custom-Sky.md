@@ -37,7 +37,7 @@ This folder will contains all of the custom skies for our planets.
     "moon_height": 75,
     "moon_size": 75
   },
-  "sunrise_color": 16755035,
+  "sunrise_color": [0.9181097, 0.5700033, 0.2, 0.57563484]
   "stars": {
     "vanilla": false,
     "moving_stars": false,
