@@ -38,6 +38,7 @@ This folder will contains all of the custom skies for our planets.
     "moon_size": 75
   },
   "sunrise_color": [255, 0, 0]
+  "sunrise_alpha_modifier": 1
   "stars": {
     "vanilla": false,
     "moving_stars": false,
