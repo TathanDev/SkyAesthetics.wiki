@@ -17,11 +17,7 @@ The constellation folder will contain all of our constellations !
 {
   "id": "sky_aesthetics:big_dipper",
   "scale": 1,
-  "color": {
-    "r": 0,
-    "g": 0,
-    "b": 255
-  },
+  "color": [255, 255, 255],
   "firstPoint": [0.04559607, 0.47792587, 0.877216],
   "points": [
     [-0.05, -0.05, 0],
