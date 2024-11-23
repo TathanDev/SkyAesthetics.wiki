@@ -45,11 +45,7 @@ This folder will contains all of the custom skies for our planets.
     "count": 100,
     "all_days_visible": false,
     "scale": 0.05,
-    "color": {
-      "r": 255,
-      "g": 255,
-      "b": 255
-    },
+    "color": [255, 255, 255],
     "shooting_stars": {
       "percentage": 99,
       "random_lifetime": [20, 100],
