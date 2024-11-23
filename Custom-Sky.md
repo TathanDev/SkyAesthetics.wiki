@@ -62,7 +62,7 @@ This folder will contains all of the custom skies for our planets.
   "sky_objects": [],
   "sky_color": {
     "custom_color": false,
-    "color": [255, 255, 255]
+    "color": [255, 255, 255, 1]
   },
   "constellations": [
     "sky_aesthetics:big_dipper"
@@ -190,7 +190,7 @@ Sky Objects allows you to add object to the sky.
 
 `custom_color` : enable the custom color
 
-`color`: the R, G and B value for the sky color
+`color`: the R, G, B and alpha value for the sky color
 
 ***
 
