@@ -115,7 +115,9 @@ This folder will contains all of the custom skies for our planets.
 
 ***
 
-`sunrise_color`: The color of the sunrise (R, G, B and luminosity or something like this)
+`sunrise_color`: The color of the sunrise (R, G and B values)
+
+`sunrise_alpha_modifier`: the a modifier for the alpha value (alpha * sunrise_alpha_modifier)
 
 ***
 
