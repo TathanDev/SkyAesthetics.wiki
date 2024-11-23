@@ -167,6 +167,11 @@ Sky Objects allows you to add object to the sky.
         0.0,
         5.0
       ],
+      "object_rotation": [
+        50,
+        0.0,
+        50
+      ],
       "height": 100,
       "rotation_type": "DAY"
     }
@@ -178,7 +183,9 @@ Sky Objects allows you to add object to the sky.
 
 `size`: The size of the object
 
-`rotation`: A Vector3 that is the rotation of the object
+`rotation`: A Vector3 that is the rotation of the object. It's the position of the objects in the sky
+
+`object_rotation`: A Vector3 that is the rotation of the object itself
 
 `height`: The height of the object in the sky
 
