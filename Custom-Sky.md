@@ -74,7 +74,13 @@ This folder will contains all of the custom skies for our planets.
   "condition": {
     "condition": true,
     "biome": "minecraft:plains"
-  }
+  },
+   "custom_cloud_color": {
+     "base_color": [255, 0, 0],
+     "rain_color": [0, 255, 0],
+     "storm_color": [0, 0, 255],
+     "always_base_color": false
+   }
 }
 ```
 
@@ -208,6 +214,18 @@ With this, you can configure your custom sky to only render if the player is in 
 `biomes` : a tag biome.  You can only choose between `biome` and `biomes`
 
 ⚠️ : Don't make two skies active in the same biomes !
+
+
+### Custom Cloud Color (Optionnal)
+With this, you can configure your custom sky to only render if the player is in a biome(s)
+
+`base_color` : R,G and B value
+
+`rain_color` : R,G and B value. Only active when it's rain
+
+`storm_color` : R,G and B value. Only active when there is a storm
+
+`always_base_color` : if true, the clouds color will be only `base_color`
 
 
 ## Examples
