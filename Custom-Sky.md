@@ -2,6 +2,8 @@
 
 Learn how to have a beautiful sky !
 
+This wiki is for the 1.4.0 version of the mod.
+
 ## Creation of the Resourcepack
 
 First, you'll need to create the base of the resourcepack. The structure of the resourcepack should look like this :
@@ -10,22 +12,23 @@ First, you'll need to create the base of the resourcepack. The structure of the 
 ├─ assets
 │  └─ [namespace]
 │         └─ sky
+│            └─ your_sky.json
 │
 └─ pack.mcmeta
 ```
 
-
 **The sky folder**
-This folder will contains all of the custom skies for our planets.
+This folder will contain all the custom skies for our planets.
 
 ```json
 {
   "id": "namespace:my_sky",
   "world": "minecraft:overworld",
-  "cloud": true,
-  "cloud_height": 192,
-  "fog": true,
   "rain": true,
+  "sky_type": "END",
+  "sunrise_color": [255, 0, 0],
+  "sunrise_alpha_modifier": 1,
+  "sky_objects": [],
   "custom_vanilla_objects": {
     "sun": true,
     "sun_texture": "textures/environment/sun.png",
@@ -37,8 +40,21 @@ This folder will contains all of the custom skies for our planets.
     "moon_height": 75,
     "moon_size": 75
   },
-  "sunrise_color": [255, 0, 0]
-  "sunrise_alpha_modifier": 1
+  "cloud_settings": {
+    "cloud": false,
+    "cloud_height": 192,
+    "cloud_color": {
+      "base_color": [255, 0, 0],
+      "rain_color": [0, 255, 0],
+      "storm_color": [0, 0, 255],
+      "always_base_color": false
+    }
+  },
+  "fog_settings": {
+    "fog": true,
+    "fog_color": [255, 0, 0],
+    "fog_density": [10, 11]
+  },
   "stars": {
     "vanilla": false,
     "moving_stars": false,
@@ -58,8 +74,6 @@ This folder will contains all of the custom skies for our planets.
       }
     }
   },
-  "sky_type": "END",
-  "sky_objects": [],
   "sky_color": {
     "custom_color": false,
     "color": [255, 255, 255, 1]
@@ -84,14 +98,15 @@ This folder will contains all of the custom skies for our planets.
 
 `world`: The world/dimension you want your sky to be active
 
-`cloud`: if the dimension should have cloud
-
-`cloud_height`: The height of the clouds
-
-`fog`: if the dimension should have fog
-
 `rain`: Should the rain/snow is render
 
+`sunrise_color`: The color of the sunrise (R, G and B values)
+
+`sunrise_alpha_modifier`: This is a modifier for the alpha value (alpha * sunrise_alpha_modifier)
+
+`sky_type`: Available type "END", "NONE" and "NORMAL"
+
+`sky_objects`: A list of Sky Objects
 
 ### Custom Vanilla Objects
 
@@ -113,18 +128,13 @@ This folder will contains all of the custom skies for our planets.
 
 `moon_size`: The size of the moon
 
-***
-
-`sunrise_color`: The color of the sunrise (R, G and B values)
-
-`sunrise_alpha_modifier`: the a modifier for the alpha value (alpha * sunrise_alpha_modifier)
 
 ***
 
 ### Stars
 `vanilla`: should the stars need to be vanilla stars (If true, all the other params dont' count)
 
-`moving_stars`: should the stars move 
+`moving_stars`: should the stars move
 
 `count`: The amount of stars
 
@@ -135,8 +145,6 @@ This folder will contains all of the custom skies for our planets.
 `color`: The R, G and B value of the stars color
 
 **Shooting Stars**
-
-(Available in 1.1.0 (1.21)
 
 `percentage`: Every tick, a random number will be gererated (Min 1 and Max 1000) and if the value is equals or bigger than the percentage, a new shooting star will be created
 
@@ -150,9 +158,24 @@ This folder will contains all of the custom skies for our planets.
 
 ***
 
-`sky_type`: Available type "END", "NONE" and "NORMAL"
+### Cloud Settings (Optional)
 
-`sky_objects`: A list of Sky Objects
+`cloud`: If the clouds should be rendered
+
+`cloud_height`: The height of the clouds
+
+`cloud_color`: The color of the clouds. This param is a json object with the following params : `base_color`, `rain_color`, `storm_color` who are Vector3f that represent R, G and B value and `always_base_color` which is a boolean. If this last param is true, the clouds will always be the `base_color` (Optionnal)
+
+***
+
+### Fog Settings (Optional)
+
+`fog`: If the fog should be rendered 
+
+`fog_color`: The color of the fog (R, G and B values) (Optional)
+
+`fog_density`: The minimum and maximum value of the fog density (Optional)
+
 
 ***
 
@@ -209,7 +232,7 @@ Sky Objects allows you to add object to the sky.
 
 ***
 
-### Show Condition (Optionnal)
+### Show Condition (Optional)
 With this, you can configure your custom sky to only render if the player is in a biome(s)
 
 `condition` : if the condition is active
@@ -221,26 +244,15 @@ With this, you can configure your custom sky to only render if the player is in 
 ⚠️ : Don't make two skies active in the same biomes !
 
 
-### Custom Cloud Color (Optionnal)
-With this, you can configure your custom sky to only render if the player is in a biome(s)
 
-`base_color` : R,G and B value
+# Examples
 
-`rain_color` : R,G and B value. Only active when it's rain
+You can find exemples in the Github of the [Stellaris Project](https://github.com/st0x0ef/stellaris/tree/1.21/common/src/main/resources/assets/stellaris/renderer/sky)
 
-`storm_color` : R,G and B value. Only active when there is a storm
-
-`always_base_color` : if true, the clouds color will be only `base_color`
-
-
-## Examples
-
-You can find exemples in the github of the [Stellaris Project](https://github.com/st0x0ef/stellaris/tree/1.21/common/src/main/resources/assets/stellaris/renderer/sky)
-
-## New Features and breaking changes
+# New Features and breaking changes
 
 This mod is, like I said, still in development so new feature will "normally" be available.
 
-But this mean that the json files can be broke because of that. It's why all the new features will be set to `Optional` to avoid broken resource packs !
+But this mean that the json files can be broken because of that. When doing breaking changes, all theses changes are listed in the changelog and example are showed. The wiki is directly updated with the new changes.
+For new features, the wiki is also updated with the new features and theses features are set as optional.
 
-⚠️ : The features will be set optional only during the version! This means that a feature introduce in `1.1.0` will become Unoptional in `1.2.0`
