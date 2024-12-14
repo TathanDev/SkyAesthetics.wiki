@@ -67,11 +67,7 @@ This folder will contain all the custom skies for our planets.
       "random_lifetime": [20, 100],
       "scale": 0.5,
       "speed": 0.4,
-      "color": {
-        "r": 255,
-        "g": 255,
-        "b": 255
-      }
+      "color": [255, 255, 255]
     }
   },
   "sky_color": {
