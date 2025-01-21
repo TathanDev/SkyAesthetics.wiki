@@ -1,5 +1,7 @@
 # Custom Planets Sky
 
+## ⚠️ Attention : Sky Aesthetics support multiple minecraft version and things can change between version. We recommend you to use the [Misode Website](https://misode.github.io/sky-aesthetics/sky/) for Sky Aesthetics
+
 Learn how to have a beautiful sky !
 
 This wiki is for the 1.4.0 version of the mod.
