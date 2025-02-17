@@ -4,7 +4,7 @@
 
 Learn how to have a beautiful sky !
 
-This wiki is for the 1.4.0 version of the mod.
+This wiki is for the 1.5.0 version of the mod.
 
 ## Creation of the Resourcepack
 
@@ -13,7 +13,7 @@ First, you'll need to create the base of the resourcepack. The structure of the 
 ```
 ├─ assets
 │  └─ [namespace]
-│         └─ sky
+│         └─ sky_aesthetics
 │            └─ your_sky.json
 │
 └─ pack.mcmeta
