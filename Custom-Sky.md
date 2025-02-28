@@ -245,7 +245,7 @@ With this, you can configure your custom sky to only render if the player is in 
 
 # Examples
 
-You can find exemples in the Github of the [Stellaris Project](https://github.com/st0x0ef/stellaris/tree/1.21/common/src/main/resources/assets/stellaris/renderer/sky)
+You can find exemples in the Github of the [Stellaris Project](https://github.com/st0x0ef/stellaris/tree/1.21/common/src/main/resources/assets/stellaris/sky)
 
 # New Features and breaking changes
 
